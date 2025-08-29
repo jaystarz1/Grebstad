@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .bg{fill:#D4A574}
+      .fg{fill:#ffffff;font-family:'Oswald', Arial, sans-serif;font-size:34px;font-weight:700}
+    </style>
+  </defs>
+  <rect class="bg" width="64" height="64" rx="12" ry="12"/>
+  <text class="fg" x="20" y="43">F</text>
+</svg>
